@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Book Management</title>
+  <link rel="stylesheet" href="bookshelf.css" />
+</head>
+<body>
+  <div class="container">
+
+    <div id="addControls">
+        <h1> Libary Managment System</h1>
+        <h2>Add Books</h2>
+      <input id="Bookinput" placeholder="Enter book title" />
+      <button onclick="addFront()">Add Front</button>
+      <button onclick="addEnd()">Add End</button>
+    </div>
+
+    <div id="removeControls">
+        <h2>Remove Books</h2>
+      <button onclick="removeFront()">Remove Front</button>
+      <button onclick="removeEnd()">Remove End</button>
+    </div>
+
+    <div id="output"></div>
+  </div>
+
+  <script src="bookshelf.js" defer></script>
+</body>
+</html>
